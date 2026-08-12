@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HandEmion Biotechnology — La scienza che protegge il domani</title>
+<meta name="description" content="HandEmion Biotechnology — sito fittizio creato per un progetto cinematografico.">
+<style>
+:root{
+  --navy:#071421; --navy2:#0d2235; --blue:#43a8e8; --ice:#dcecf6;
+  --white:#f7fafc; --muted:#a9bdcc; --line:rgba(120,190,230,.22);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.hero{min-height:92vh;position:relative;overflow:hidden;display:flex;align-items:center;
+background:linear-gradient(90deg,rgba(3,11,18,.96) 0%,rgba(3,11,18,.78) 43%,rgba(3,11,18,.20) 100%),
+url("assets/testimonial.png") center/cover no-repeat;}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:35%;background:linear-gradient(transparent,var(--navy))}
+.nav{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;
+padding:22px 6%;border-bottom:1px solid var(--line);background:rgba(5,16,27,.52);backdrop-filter:blur(10px)}
+.brand{display:flex;align-items:center;gap:16px;font-weight:700;letter-spacing:.16em}
+.brand img{width:58px;height:58px;object-fit:cover;border-radius:50%}
+.brand span{font-size:14px}
+.navlinks{display:flex;gap:26px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hero-content{position:relative;z-index:2;width:min(720px,88%);margin-left:7%;padding-top:60px}
+.kicker{color:var(--blue);font-size:13px;letter-spacing:.24em;text-transform:uppercase;font-weight:bold}
+h1{font-size:clamp(44px,7vw,88px);line-height:.94;margin:18px 0 24px;letter-spacing:-.04em}
+h1 em{font-style:normal;color:var(--blue)}
+.lead{font-size:clamp(18px,2.1vw,25px);color:var(--ice);max-width:620px}
+.cta{display:inline-block;margin-top:25px;padding:14px 24px;border:1px solid var(--blue);color:white;
+text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:bold;background:rgba(36,135,194,.14)}
+section{padding:92px 7%;border-top:1px solid var(--line)}
+.wrap{max-width:1180px;margin:auto}
+.eyebrow{color:var(--blue);text-transform:uppercase;letter-spacing:.2em;font-size:12px;font-weight:bold}
+h2{font-size:clamp(32px,4vw,56px);line-height:1;margin:12px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:linear-gradient(145deg,rgba(22,52,73,.75),rgba(8,23,36,.85));border:1px solid var(--line);padding:30px;min-height:220px}
+.card .num{font-size:13px;color:var(--blue);letter-spacing:.15em}
+.card h3{font-size:22px;margin:28px 0 10px}
+.card p{color:var(--muted);margin:0}
+.feature{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.featurebox{border:1px solid var(--line);padding:36px;background:radial-gradient(circle at 70% 20%,rgba(56,165,224,.18),transparent 45%),#0a1c2b}
+.quote{font-size:30px;line-height:1.2;color:white}
+.quote span{display:block;color:var(--blue);font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-top:20px}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);margin-top:42px}
+.pillar{background:var(--navy2);padding:28px;min-height:180px}
+.pillar b{color:var(--blue);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.pillar h3{margin:12px 0 8px}
+.pillar p{color:var(--muted);font-size:14px;margin:0}
+.notice{background:#06101a;border:1px solid rgba(67,168,232,.3);padding:28px;margin-top:30px;color:#b9cbd6;font-size:13px}
+.notice strong{color:white}
+footer{padding:48px 7%;background:#030b12;border-top:1px solid var(--line)}
+.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:40px;align-items:flex-start}
+.footer-brand img{width:150px;height:150px;object-fit:cover;border-radius:50%;margin-bottom:12px}
+.footer-brand p{color:var(--muted);max-width:360px;font-size:13px}
+.disclaimer{max-width:650px;color:#8299a8;font-size:11px;line-height:1.65}
+.disclaimer strong{color:#b7c8d2}
+@media(max-width:800px){
+ .navlinks{display:none}.hero{min-height:85vh;background-position:62% center}
+ .hero-content{margin-left:6%;padding-top:80px}.grid,.feature,.pillars{grid-template-columns:1fr}
+ .footer-inner{flex-direction:column}.card{min-height:0}
+}
+</style>
+</head>
+<body>
+<header class="hero" id="home">
+  <nav class="nav">
+    <a class="brand" href="#home">
+      <img src="assets/handemion-logo.png" alt="HandEmion Biotechnology">
+      <span>HANDEMION<br><small>BIOTECHNOLOGY</small></span>
+    </a>
+    <div class="navlinks">
+      <a href="#ricerca">Ricerca</a><a href="#crio">Criogenia</a><a href="#futuro">Il futuro</a><a href="#note">Note</a>
+    </div>
+  </nav>
+  <div class="hero-content">
+    <div class="kicker">HandEmion Biotechnology</div>
+    <h1>La scienza che protegge <em>il domani.</em></h1>
+    <p class="lead">Ricerca criogenica, innovazione farmaceutica e nuove possibilità per preservare ciò che conta: la vita e il futuro del nostro pianeta.</p>
+    <a class="cta" href="#crio">Scopri la criogenia</a>
+  </div>
+</header>
+
+<section id="ricerca">
+  <div class="wrap">
+    <div class="eyebrow">La nostra ricerca</div>
+    <h2>Una nuova idea di futuro.</h2>
+    <p style="max-width:760px;color:var(--muted);font-size:18px">
+      HandEmion Biotechnology nasce nel mondo narrativo del progetto come azienda farmaceutica
+      dedicata alla ricerca di tecnologie avanzate per la conservazione biologica e la criogenia.
+      La sua comunicazione unisce rigore scientifico, responsabilità ambientale e una promessa semplice:
+      <strong style="color:white">proteggere il domani.</strong>
+    </p>
+    <div class="grid" style="margin-top:42px">
+      <article class="card"><div class="num">01 / SCIENZA</div><h3>Ricerca avanzata</h3><p>Protocolli di conservazione progettati per affrontare le sfide di un mondo in trasformazione.</p></article>
+      <article class="card"><div class="num">02 / RESPONSABILITÀ</div><h3>Risorse e futuro</h3><p>Una visione che mette al centro il rapporto tra vita, risorse disponibili e generazioni future.</p></article>
+      <article class="card"><div class="num">03 / INNOVAZIONE</div><h3>Oltre il presente</h3><p>La ricerca guarda a un futuro nel quale il tempo può diventare una nuova risorsa scientifica.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="crio">
+  <div class="wrap feature">
+    <div>
+      <div class="eyebrow">Criogenia</div>
+      <h2>Conservare oggi.<br><span style="color:var(--blue)">Proteggere domani.</span></h2>
+      <p style="color:var(--muted);font-size:17px">
+        Nel mondo di HandEmion, la criogenia rappresenta una delle risposte più ambiziose
+        alla crisi delle risorse. La conservazione permette di immaginare un tempo diverso,
+        nel quale la ricerca possa continuare a lavorare mentre il pianeta cambia.
+      </p>
+      <a class="cta" href="#futuro">La nostra visione</a>
+    </div>
+    <div class="featurebox">
+      <div class="quote">“Il futuro non è qualcosa che aspettiamo. È qualcosa che scegliamo.”<span>— HandEmion Biotechnology</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="futuro">
+  <div class="wrap">
+    <div class="eyebrow">Una scelta responsabile</div>
+    <h2>Il futuro ha bisogno di scelte responsabili.</h2>
+    <div class="pillars">
+      <div class="pillar"><b>01 / Pianeta</b><h3>Meno pressione</h3><p>Una visione narrativa in cui la conservazione contribuisce a ridurre la pressione sulle risorse.</p></div>
+      <div class="pillar"><b>02 / Vita</b><h3>Preservare</h3><p>La ricerca al servizio della conservazione e della possibilità di un nuovo domani.</p></div>
+      <div class="pillar"><b>03 / Etica</b><h3>Responsabilità</h3><p>Ogni progresso scientifico porta con sé domande, scelte e responsabilità.</p></div>
+      <div class="pillar"><b>04 / Tempo</b><h3>Una nuova risorsa</h3><p>La criogenia diventa, nell'universo del film, un modo per attraversare il tempo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonial">
+  <div class="wrap">
+    <div class="eyebrow">Volti della ricerca</div>
+    <h2>La scienza è fatta di persone.</h2>
+    <div style="display:grid;grid-template-columns:260px 1fr;gap:34px;align-items:center">
+      <img src="assets/testimonial.png" alt="Testimonial della campagna HandEmion" style="width:100%;height:320px;object-fit:cover;object-position:center 22%;filter:saturate(.9)">
+      <div>
+        <p style="font-size:24px;margin-top:0">“Non possiamo sapere come sarà il domani. Possiamo però scegliere quanto prepararci ad affrontarlo.”</p>
+        <p style="color:var(--blue);font-size:12px;letter-spacing:.16em;text-transform:uppercase">Testimonial della campagna HandEmion</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="note">
+  <div class="wrap">
+    <div class="eyebrow">Nota importante</div>
+    <h2>Un mondo costruito per il cinema.</h2>
+    <div class="notice">
+      <strong>OPERA DI FINZIONE — PROGETTO CINEMATOGRAFICO</strong><br><br>
+      Questo sito è un'opera di finzione realizzata esclusivamente per finalità artistiche,
+      narrative e cinematografiche. <strong>HandEmion Biotechnology</strong>, il suo marchio,
+      le attività, i prodotti, i protocolli, i personaggi e le situazioni qui rappresentati
+      sono immaginari e appartengono all'universo narrativo del cortometraggio.
+      Eventuali riferimenti o somiglianze con persone, aziende, marchi, istituzioni,
+      organizzazioni o fatti reali sono puramente casuali e non intenzionali.
+      Le persone raffigurate nelle immagini sono attori/interpreti coinvolti nel progetto.
+      Il contenuto non costituisce informazione, consulenza o comunicazione sanitaria reale.
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="assets/handemion-logo.png" alt="HandEmion Biotechnology">
+      <div style="letter-spacing:.2em;font-size:12px">HANDEMION BIOTECHNOLOGY</div>
+      <p>La scienza che protegge il domani.</p>
+    </div>
+    <div class="disclaimer">
+      <strong>FICTIONAL WEBSITE — MADE FOR A SHORT FILM</strong><br><br>
+      Questo sito e tutti i suoi contenuti sono stati creati per un progetto cinematografico.
+      HandEmion Biotechnology è un'entità immaginaria. Ogni riferimento a persone, aziende,
+      marchi, organizzazioni o avvenimenti reali è casuale e non voluto. Le immagini dei
+      testimonial rappresentano interpreti/attori del progetto. Nessun prodotto o servizio
+      presentato in questo sito è reale o commercializzato.
+    </div>
+  </div>
+</footer>
+</body>
+</html>
